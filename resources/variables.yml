@@ -1,0 +1,7 @@
+variables:
+  cluster_id_var:
+    default: 0909-194633-vrkaq7k9
+    description: Your cluster ID
+  username_var:
+    default: ${workspace.current_user.userName}
+    description: Your username
